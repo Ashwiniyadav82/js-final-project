@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive JS Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    #message {
+      display: none;
+      margin-top: 10px;
+      color: rgb(60, 0, 128);
+    }
+    #numbers {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="welcome">hi user</h1>
+
+  <input type="text" id="username" placeholder="Enter your name">
+  <button onclick="greetUser()">Greet Me</button>
+
+  <br><br>
+  <button onclick="changeBackground()">Change Background</button>
+
+  <br><br>
+  <button onclick="toggleMessage()">Show/Hide Message</button>
+  <p id="message">🎉 You found the hidden message!</p>
+
+  <br><br>
+  <button onclick="printNumbers()">Print Numbers</button>
+  <div id="numbers"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
